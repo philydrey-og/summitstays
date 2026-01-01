@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact | SummitStay Management</title>
+  <meta name="description" content="Request a management quote for your Poconos short-term rental. SummitStay Management provides end-to-end STR operations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="SummitStay Management Home">
+        <div class="brand-mark" aria-hidden="true">⛰</div>
+        <div class="brand-text">
+          <div class="brand-name">SummitStay</div>
+          <div class="brand-sub">Management</div>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h1>Request a Management Quote</h1>
+        <p class="lead">
+          Share the basics and we’ll follow up with next steps. If you prefer, email us directly.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="card">
+          <h2 class="card-title">Tell us about your property</h2>
+
+          <!-- Static sites can't process forms without a backend.
+               Use Netlify Forms, Formspree, or a server endpoint later.
+               For now: mailto fallback. -->
+          <form id="quoteForm">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required />
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone (optional)</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" />
+            </div>
+
+            <div class="field">
+              <label for="location">Property Location (Town/Area)</label>
+              <input id="location" name="location" type="text" placeholder="e.g., Lake Harmony, Tobyhanna" required />
+            </div>
+
+            <div class="field">
+              <label for="message">Goals / Notes</label>
+              <textarea id="message" name="message" rows="5" placeholder="Bedrooms, current revenue, challenges, timeline…" required></textarea>
+            </div>
+
+            <button class="button" type="submit">Send</button>
+            <p class="muted small">
+              This form uses your email client (mailto) by default. If you deploy on Netlify/Cloudflare, I can switch it to a true form handler.
+            </p>
+          </form>
+        </div>
+
+        <div class="card card-alt">
+          <h2 class="card-title">Direct Contact</h2>
+          <p class="card-text muted">Replace placeholders with your real contact info.</p>
+          <div class="contact-lines">
+            <div><strong>Email:</strong> <a href="mailto:hello@summitstaymanagement.com">hello@summitstaymanagement.com</a></div>
+            <div><strong>Phone:</strong> <a href="tel:+12155551234">(215) 555-1234</a></div>
+            <div><strong>Service Area:</strong> Poconos, PA</div>
+          </div>
+
+          <div class="divider"></div>
+
+          <h3>What happens next?</h3>
+          <ol class="steps">
+            <li>We review your property and goals.</li>
+            <li>We share a recommended management plan and fee structure.</li>
+            <li>We schedule onboarding and launch improvements.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>
+        <div class="footer-brand">SummitStay Management</div>
+        <div class="muted">Peak Performance for Your Property</div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+      </div>
+      <div class="muted">© <span id="year"></span> SummitStay Management. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
